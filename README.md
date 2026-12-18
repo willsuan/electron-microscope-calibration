@@ -72,6 +72,6 @@ Of 315 entries that the organizer’s nominal reference called unresolved, the o
 
 **Author’s acknowledgment**
 
-William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote nearly all project code, performed calculations, and ran experiments. Claude also contributed substantially to video production, repository preparation, and writing.
+William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote all project code, performed calculations and ran experiments as directed. Claude also contributed substantially to video production, repository preparation, and writing.
 
 [Contributions](CONTRIBUTIONS.md) · [Software credits and licenses](study/ATTRIBUTION.md) · [Prior work](study/PRIOR-WORK.md) · [Practice studies](study/science/HISTORY.md) · [Additional comparisons](follow-up/README.md) · [Paper source](paper/main.tex) · [Supplement source](paper/supplement.tex) · [Build instructions](paper/README.md)
