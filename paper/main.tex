@@ -41,9 +41,7 @@ justification=raggedright,singlelinecheck=false,skip=4pt,hypcap=false}
 {\fontsize{19.2}{22}\selectfont\bfseries Locating a beam deflector from spot displacement and width\par}
 {\large William Suan}\hfill{\small\color{teal}\sffamily\bfseries\href{https://github.com/willsuan/electron-microscope-calibration}{GitHub}\enspace $\cdot$\enspace\href{https://youtu.be/r6HnwkEKMVk}{Film (2:58)}}\hfill{\small\color{teal}\bfseries Microscopy Hackathon 3 \quad Challenge 2.4}\par
 \vspace{-5pt}{\color{teal}\rule{\linewidth}{.85pt}}\par
-\textbf{Abstract.}
-From 102 images, our solver estimates 52 properties of a simulated electron microscope. The last four views refine the gun deflector's position, gain and rotation. We trained the bias correction on 32 instruments and tested it on 63 others. Adding spot width to displacement-only regression and recalibrating cut mean absolute axial error from \textbf{582 to 448\um} (23\%). The paired reduction was 134\um{} (95\% bootstrap interval 79--196\um). Position intervals covered 54 of 63 true values, versus 55 with displacement alone.
-
+\textbf{Abstract.} Our solver estimates 52 properties of a simulated electron microscope. On 63 test instruments, it reduced mean absolute error in the gun deflector's axial position by \textbf{23\% (582 to 448\um)} versus displacement-only regression, using the \textbf{same 102 images} per instrument. We trained four ridge regressions on 32 separate instruments to correct optical predictions using spot width and displacement. The gain includes recalibration. The paired reduction was 134\um{} (95\% bootstrap interval 79--196\um). Position intervals covered 54 of 63 true values, versus 55 with displacement alone.
 \section{Introduction}
 A stronger bend near the detector can mimic a weaker one upstream (Fig.~1a). An aperture can also narrow a spot and shift its center by clipping one side of the beam. Pfeifer et al.~[1] used beam diameter for lens calibration. Can spot width help correct this centroid bias when locating a deflector?
 
