@@ -38,9 +38,19 @@ justification=raggedright,singlelinecheck=false,skip=4pt,hypcap=false}
 \raggedbottom
 \begin{document}
 \color{ink}
-{\fontsize{19.2}{22}\selectfont\bfseries Locating a beam deflector from spot displacement and width\par}
-{\large William Suan}\hfill{\small\color{teal}\sffamily\bfseries\href{https://github.com/willsuan/electron-microscope-calibration}{GitHub}\enspace $\cdot$\enspace\href{https://youtu.be/r6HnwkEKMVk}{Film (2:58)}}\hfill{\small\color{teal}\bfseries Microscopy Hackathon 3 \quad Challenge 2.4}\par
-\vspace{-5pt}{\color{teal}\rule{\linewidth}{.85pt}}\par
+% Shared paper header, aligned to the article text measure.
+\vbox{\offinterlineskip\kern 7.15bp
+\hbox to \linewidth{\fontsize{18.4}{21}\selectfont\bfseries Locating a beam deflector from spot displacement and width\hfil}
+\kern 6pt
+\hbox to \linewidth{\fontsize{12}{14}\selectfont William Suan\hfill
+{\color{teal}\fontsize{10}{12}\selectfont\bfseries
+{\sffamily\href{https://github.com/willsuan/electron-microscope-calibration}{GitHub}\enspace$\cdot$\enspace
+\href{https://youtu.be/r6HnwkEKMVk}{Film (2:58)}}\hfill
+Microscopy Hackathon 3\quad Challenge 2.4}}
+\kern 4pt
+{\color{teal}\hrule height .8pt}}
+\nointerlineskip
+\kern 4.1bp
 \textbf{Abstract.} Our solver estimates 52 properties of a simulated electron microscope. On 63 test instruments, it reduced mean absolute error in the gun deflector's axial position by \textbf{23\% (582 to 448\um)} versus displacement-only regression, using the \textbf{same 102 images} per instrument. We trained four ridge regressions on 32 separate instruments to correct optical predictions using spot width and displacement. The gain includes recalibration. The paired reduction was 134\um{} (95\% bootstrap interval 79--196\um). Position intervals covered 54 of 63 true values, versus 55 with displacement alone.
 \section{Introduction}
 A stronger bend near the detector can mimic a weaker one upstream (Fig.~1a). An aperture can also narrow a spot and shift its center by clipping one side of the beam. Pfeifer et al.~[1] used beam diameter for lens calibration. Can spot width help correct this centroid bias when locating a deflector?
